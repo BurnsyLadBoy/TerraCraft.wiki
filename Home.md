@@ -3,7 +3,6 @@
 ---
 
 TerraBurnsy is a 3D heightmap game. It has objects that spawn randomly around the map. it has realistic 
-
 physics (more realism soon).
 
 
