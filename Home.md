@@ -17,8 +17,6 @@ The game was created on 19/02/2015.
 
 Probably:
 
-X and Z acceleration
-
 More of a goal
 
 ---
