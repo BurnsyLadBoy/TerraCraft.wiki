@@ -19,11 +19,13 @@ Probably:
 
 More of a goal
 
+Title screen
+
+Inventory
+
 ---
 
 Might:
-
-Title screen
 
 3rd person (very little)
 
